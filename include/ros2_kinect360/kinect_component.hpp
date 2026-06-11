@@ -1,5 +1,5 @@
-#ifndef KINECT_ROS2__KINECT_ROS2_COMPONENT_HPP_
-#define KINECT_ROS2__KINECT_ROS2_COMPONENT_HPP_
+#ifndef ROS2_KINECT360__KINECT_COMPONENT_HPP_
+#define ROS2_KINECT360__KINECT_COMPONENT_HPP_
 
 extern "C"
 {
@@ -9,16 +9,16 @@ extern "C"
 #include "camera_info_manager/camera_info_manager.hpp"
 #include "image_transport/image_transport.hpp"
 #include "sensor_msgs/msg/camera_info.hpp"
-#include "cv_bridge/cv_bridge.h"
+#include "cv_bridge/cv_bridge.hpp"
 
-namespace kinect_ros2
+namespace ros2_kinect360
 {
 
-class KinectRosComponent : public rclcpp::Node
+class KinectComponent : public rclcpp::Node
 {
 public:
-  KinectRosComponent(const rclcpp::NodeOptions & options);
-  ~KinectRosComponent();
+  KinectComponent(const rclcpp::NodeOptions & options);
+  ~KinectComponent();
 
 private:
   freenect_context * fn_ctx_;
@@ -37,4 +37,4 @@ private:
 };
 
 }
-#endif  // KINECT_ROS2__KINECT_ROS2_COMPONENT_HPP_
+#endif  // ROS2_KINECT360__KINECT_COMPONENT_HPP_

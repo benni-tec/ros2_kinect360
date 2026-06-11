@@ -1,4 +1,6 @@
-# `kinect_ros2`
+> **Note:** This is a fork of [fadlio/kinect_ros2](https://github.com/fadlio/kinect_ros2), updated and renamed to support ROS 2 Jazzy.
+
+# ros2_kinect360
 
 ## Interface
 
@@ -20,7 +22,7 @@ The package was tested using a manual build from the [libfreenect](https://githu
 Copy the repo to your workspace source folder.
 ~~~
 cd ~/ws/src
-git clone https://github.com/fadlio/kinect_ros2
+git clone https://github.com/benni-tec/ros2_kinect360
 ~~~
 
 ### 3. Install any missing ROS packages

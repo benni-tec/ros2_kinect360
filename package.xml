@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
-  <name>kinect_ros2</name>
+  <name>ros2_kinect360</name>
   <version>0.0.1</version>
   <description>Kinect v1 driver for ROS2</description>
   <maintainer email="fernandodelio@gmail.com">Fernando de Lio</maintainer>
@@ -11,7 +11,9 @@
 
   <depend>libfreenect</depend>
   <depend>rclcpp</depend>
+  <depend>rclcpp_components</depend>
   <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
   <depend>cv_bridge</depend>
   <depend>image_transport</depend>
   <depend>camera_info_manager</depend>
